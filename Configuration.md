@@ -1,0 +1,1 @@
+This plugin only works when ServerListPlus is installed on spigot next to this plugin.
