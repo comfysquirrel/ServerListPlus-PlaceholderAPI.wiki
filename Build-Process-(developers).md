@@ -1,4 +1,4 @@
-Put the [ServerListPlus jar](https://github.com/Minecrell/ServerListPlus/releases) into the root project directory, then right click > add as library.
+Put the [ServerListPlus jar](https://github.com/Minecrell/ServerListPlus/releases) into the root project directory, then right click > add as library. Open project settings > modules and set the scope on ServerListPlus to "Provided"
 ```
 mvn package
 ```
