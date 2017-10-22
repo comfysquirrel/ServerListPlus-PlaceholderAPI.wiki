@@ -1,4 +1,4 @@
-Make a lib folder in the root project directory and put the [ServerListPlus Universal jar](https://github.com/Minecrell/ServerListPlus/releases) into it.
+Make a `lib` folder in the root project directory and put the [ServerListPlus Universal jar](https://github.com/Minecrell/ServerListPlus/releases) into it.
 ```
 mvn package
 ```
