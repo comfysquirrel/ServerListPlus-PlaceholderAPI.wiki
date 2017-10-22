@@ -1,1 +1,1 @@
-This plugin only works when ServerListPlus is installed on spigot next to this plugin.
+This plugin only works when it is installed on Spigot along with [ServerListPlus](https://github.com/Minecrell/ServerListPlus).
