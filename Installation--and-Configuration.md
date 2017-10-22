@@ -9,5 +9,5 @@ Example:
 ```
 Notes:
 - `,5` is the number of players to show. Omit this to show all the online players.
-- Between `|` and the closing `%` is the delimiter between players.
+- Between `|` and the last `%` is the delimiter between players.
 - Inside of ``` `` ``` use [placeholders from PlaceholderAPI](https://www.spigotmc.org/wiki/placeholderapi-placeholders/) (surrounded with `{}` instead of `%%` to avoid conflicting with the ServerListPlus placeholders). These will be applied to each online player.
