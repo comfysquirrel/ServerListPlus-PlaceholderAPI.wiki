@@ -10,4 +10,4 @@ Example:
 Notes:
 - `,5` is the number of players to show. Omit this to show all the online players.
 - Between `|` and the closing `%` is the delimiter between players.
-- Inside of ``` 
+- Inside of `\`\``
