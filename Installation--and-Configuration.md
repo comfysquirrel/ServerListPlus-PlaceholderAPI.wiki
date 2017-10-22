@@ -10,4 +10,4 @@ Example:
 Notes:
 - `,5` is the number of players to show. Omit this to show all the online players.
 - Between `|` and the closing `%` is the delimiter between players.
-- Inside of ``` `` ``` use placeholders from PlaceholderAPI surrounded with `{}` instead of `%%`. These will format each online player.
+- Inside of ``` `` ``` use placeholders from PlaceholderAPI surrounded with `{}` instead of `%%`. These will be applied to each online player.
