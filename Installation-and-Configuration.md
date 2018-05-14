@@ -7,8 +7,9 @@ It adds the `placeholderapi_players` placeholder for you to use in the [ServerLi
 
 Format:
 ```
-%placeholderapi_players(@server)(,limit)(|separator)`format{with_placeholders}`%
+%placeholderapi_players(@server)(,limit)(|separator)`format{with_papi_placeholders}`%
 ```
+[PAPI placeholders](https://www.spigotmc.org/wiki/placeholderapi-placeholders/)
 
 Example:
 ```
